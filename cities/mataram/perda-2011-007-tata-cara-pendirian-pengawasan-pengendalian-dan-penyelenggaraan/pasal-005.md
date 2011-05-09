@@ -1,0 +1,2 @@
+# Pasal 5
+Untuk kepentingan pendirian menara telekomunikasi yang memerlukan kriteria khusus seperti untuk keperluaan meteorology dan geofisika, televisi siaran, radio siaran, navigasi, penerbangan, pencarian dan pertolongan kecelakaan, amatir radio, komunikasi antar penduduk dan penyelenggaraan telekomunikasi khusus, instansi pemerintah tertentu/ swasta, serta keperluan transmisi jaringan telekomunikasi utama (backbone) , dikecualikan dari ketentuan-ketentuan sebagaimana dimaksud dalam Pasal 4.

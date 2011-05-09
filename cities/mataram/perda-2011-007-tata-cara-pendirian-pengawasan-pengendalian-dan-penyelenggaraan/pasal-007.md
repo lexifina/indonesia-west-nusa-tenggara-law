@@ -1,0 +1,5 @@
+# Pasal 7
+(1) Dalam upaya meminimalisasi jumlah menara telekomunikasi, pendirian menara telekomunikasi di daerah atau kawasan tertentu diharuskan untuk disiapkan dengan konstruksi menara telekomunikasi yang memenuhi syarat dan harus merupakan menara telekomunikasi bersama yang digunakan oleh lebih dari 2 (dua) operator dan/ atau penyelenggara telekomunikasi.
+(2) Operator dan/ atau penyelenggara telekomunikasi diwajibkan menyampaiakan rencana kebutuhan titik lokasi (koordinat) dan rencana penempatan antena/ menara (Cell planning) kepada pemerintah daerah untuk disesuaikan dengan pola persebaran menara telekomunikasi.
+(3) Dalam hal penyampaian rencana kebutuhan titik lokasi (koordinat) dan rencana penempatan antena/ menara sebagaimana dimaksud pada ayat (2), pihak operator wajib menyampaikan rencana dimaksud untuk kurun waktu 1 (satu) tahun ke depan.
+(4) Penyampaian rencana kebutuhan titik lokasi (koordinat) dan rencana penempatan antena/ menara sebagaimana dimaksud pada ayat (3), adalah untuk dijadikan dasar pertimbangan pemerintah daerah dalam mendirikan menara telekomunikasi bersama.
