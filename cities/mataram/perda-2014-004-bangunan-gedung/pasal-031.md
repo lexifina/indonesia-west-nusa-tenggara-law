@@ -1,0 +1,13 @@
+# Pasal 31
+(1) Ruang terbuka hijau pekarangan (RTHP) sebagaimana dimaksud dalam Pasal 30 ayat (2) huruf a sebagai ruang yang berhubungan langsung dengan dan terletak pada persil yang sama dengan Bangunan Gedung, berfungsi sebagai tempat tumbuhnya tanaman, peresapan air, sirkulasi dan fasilitas parkir, unsur estetik, sebagai ruang untuk kegiatan atau ruang fasilitas ( amenitas ).
+(2) Terhadap persyaratan ruang sempadan depan bangunan sebagaimana dimaksud dalam Pasal 30 ayat (2) huruf b dapat ditetapkan karakteristik lansekap jalan atau ruas jalan dengan mempertimbangkan keserasian tampak depan bangunan, ruang sempadan depan bangunan, pagar, jalur pejalan kaki, jalur kendaraan dan jalur hijau median jalan dan sarana utilitas umum lainnya.
+(3) Persyaratan tapak besmen terhadap lingkungan sebagaimana dimaksud dalam Pasal 30 ayat (2) huruf c berupa kebutuhan besmen dan besaran Koefisien Tapak Besmen (KTB) ditetapkan berdasarkan rencana peruntukan lahan dan ketentuan teknis.
+(4) Daerah hijau bangunan (DHB) sebagaimana dimaksud dalam Pasal 30 ayat (2) huruf e dapat berupa taman atap atau penanaman pada sisi bangunan.
+(5) Tata Tanaman sebagaimana dimaksud dalam Pasal 30 ayat (2) huruf f meliputi aspek pemilihan karakter tanaman dan penempatan tanaman dengan memperhitungkan tingkat kestabilan tanah/wadah tempat tanaman tumbuh dan tingkat bahaya yang ditimbulkannya.
+(6) Sistem sirkulasi sebagaimana dimaksud dalam Pasal 30 ayat (2) huruf g harus saling mendukung antara sirkulasi eksternal dan sirkulasi internal Bangunan Gedung serta antara individu pemakai bangunan dengan sarana transportasinya.
+(7) Fasilitas parkir sebagaimana dimaksud dalam Pasal 30 ayat (2) huruf g tidak boleh mengurangi daerah hijau yang telah ditetapkan dan harus berorientasi pada pejalan kaki, memudahkan aksesibilitas dan tidak terganggu oleh sirkulasi kendaraan.
+(8) Setiap bangunan bukan rumah tinggal wajib menyediakan fasilitas parkir kendaraan yang proporsional dengan jumlah luas lantai bangunan sesuai Standar Teknis yang diatur dalam Peraturan Walikota.
+(9) Pertandaan (Signage) sebagaimana dimaksud dalam Pasal 30 ayat (2) huruf h yang ditempatkan pada bangunan, pagar, kavling dan/atau ruang publik tidak boleh mengganggu karakter yang akan diciptakan/dipertahankan.
+(10) Pencahayaan ruang luar Bangunan Gedung sebagaimana dimaksud dalam Pasal 30 ayat (2) huruf i harus disediakan dengan memperhatikan karakter lingkungan, fungsi dan arsitektur bangunan, estetika amenitas dan komponen promosi serta harus memenuhi keserasian dengan pencahayaan dari dalam bangunan dan pencahayaan dari penerangan jalan umum.
+Paragraf 4
+Persyaratan Pengendalian Dampak Lingkungan

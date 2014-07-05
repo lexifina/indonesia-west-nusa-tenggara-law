@@ -1,0 +1,12 @@
+# Pasal 18
+(1) Bangunan Gedung harus diselenggarakan sesuai dengan peruntukan lokasi yang telah ditetapkan dalam RTRW, RDTR dan/atau RTBL.
+(2) Pemerintah Daerah wajib memberikan informasi mengenai RTRW, RDTR dan/atau RTBL sebagaimana dimaksud pada ayat (1) kepada masyarakat secara cuma-cuma.
+(3) Informasi sebagaimana dimaksud pada ayat (2) berisi keterangan mengenai peruntukan lokasi, intensitas bangunan yang terdiri dari kepadatan bangunan, ketinggian bangunan, dan garis sempadan bangunan.
+(4) Bangunan Gedung yang dibangun pada :
+a. di atas prasarana dan sarana umum;
+b. di bawah prasarana dan sarana umum;
+c. di bawah atau di atas air;
+d. di daerah jaringan transmisi listrik tegangan tinggi;
+e. di daerah yang berpotensi bencana alam; dan f. di Kawasan Keselamatan Operasional Penerbangan (KKOP);
+harus sesuai dengan peraturan perundang-undangan dan memperoleh pertimbangan serta persetujuan dari Pemerintah Daerah dan/atau instansi terkait lainnya.
+(5) Dalam hal ketentuan mengenai peruntukan lokasi sebagaimana dimaksud pada ayat (1) belum ditetapkan, maka ketentuan mengenai peruntukan lokasi sebagaimana dimaksud pada ayat (1) dapat diatur sementara dalam Peraturan Walikota.

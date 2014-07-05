@@ -1,0 +1,5 @@
+# Pasal 47
+(1) Sistem air hujan sebagaimana dimaksud dalam Pasal 44 harus direncanakan dan dipasang dengan mempertimbangkan ketinggian permukaan air tanah, permeabilitas tanah dan ketersediaan jaringan drainase lingkungan/kota.
+(2) Setiap Bangunan Gedung dan pekarangannya harus dilengkapi dengan sistem penyaluran air hujan baik dengan sistem peresapan air ke dalam tanah pekarangan dan/atau dialirkan ke dalam sumur resapan sebelum dialirkan ke jaringan drainase lingkungan.
+(3) Sistem penyaluran air hujan harus dipelihara untuk mencegah terjadinya endapan dan penyumbatan pada saluran.
+(4) Persyaratan penyaluran air hujan harus mengikuti ketentuan Standar Nasional Indonesia (SNI) Sistem Plambing edisi terbaru, Standar Nasional Indonesia (SNI) Tata Cara Perencanaan Sumur Resapan Air Hujan untuk Lahan Pekarangan edisi terbaru, Standar Nasional Indonesia (SNI) Spesifikasi Sumur Resapan Air Hujan untuk Lahan Pekarangan edisi terbaru, dan standar tentang tata cara perencanaan, pemasangan dan pemeliharaan sistem penyaluran air hujan pada Bangunan Gedung atau standar baku dan/atau pedoman terkait.

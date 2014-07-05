@@ -1,0 +1,6 @@
+# Pasal 91
+(1) Pelaporan oleh pengawas konstruksi sebagimana dimaksud dalam Pasal 89 ayat (3) dilakukan sejak dimulainya pelaksanaan kegiatan pembangunan sampai berakhirnya kegiatan pembangunan yang dilakukan secara berkala sesuai dengan tahapan perkembangan pembangunan bangunan gedung.
+(2) Apabila dalam pelaksanaan pembangunan gedung terjadi penyimpangan dan ketidaksesuaian terhadap IMB dan/atau dapat menimbulkan dampak negatif terhadap lingkungan, pengawas lapangan wajib menghentikan sementara pelaksanaan pembangunan bangunan gedung serta melaporkan kepada Dinas/Instansi terkait.
+(3) Berdasarkan laporan pengawas sebagaimana dimaksud pada ayat (2), maka Dinas/Instansi terkait :
+a. Melakukan penilaian terhadap penyimpangan dan ketidaksesuaian IMB; dan/atau b. Memerintahkan kepada pemilik untuk menunjuk pengkaji teknis melakukan kajian teknis terhadap dampak negative terhadap lingkungan.
+(4) Apabila berdasarkan hasil penilaian dan/atau kajian teknis sebagimana dimaksud pada ayat (3) masih dalam batasan ketentuan dan secara teknis dapat dipertanggungjawabkan, dinas/instansi terkait dapat memberikan persetujuan untuk melanjutkan pelaksanaan pembangunan setelah mempertimbangkan aspek sosial dan lingkungan.

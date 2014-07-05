@@ -1,0 +1,4 @@
+# Pasal 45
+(1) Sistem pengolahan dan pembuangan air limbah/kotor sebagaimana dimaksud dalam Pasal 44 harus direncanakan dan dipasang dengan mempertimbangkan jenis dan tingkat bahayanya yang diwujudkan dalam bentuk pemilihan sistem pengaliran/pembuangan dan penggunaan peralatan yang dibutuhkan dan sistem pengolahan dan pembuangannya.
+(2) Air limbah beracun dan berbahaya tidak boleh digabung dengan air limbah rumah tangga, yang sebelum dibuang ke saluran terbuka harus diproses sesuai dengan pedoman dan standar teknis terkait.
+(3) Persyaratan teknis sistem air limbah harus mengikuti Standar Nasional Indonesia (SNI) Sistem Plambing edisi terbaru, Standar Nasional Indonesia (SNI) Tata Cara Perencanaan Tangki Septik dengan Sistem Resapan edisi terbaru, Standar Nasional Indonesia (SNI) Spesifikasi dan Pemasangan Perangkap Bau edisi terbaru dan/atau standar teknis terkait.
