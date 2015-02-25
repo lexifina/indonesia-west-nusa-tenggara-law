@@ -1,0 +1,3 @@
+# Pasal 80
+(1) Pelaksanaan pengawasan penanggulangan dan pemulihan fungsi lingkungan hidup akibat pencemaran dan/atau kerusakan lingkungan hidup yang disebabkan lepas atau tumpahnya limbah B3 ke media lingkungan hidup oleh penghasil, pengumpul, pengangkut, pengolah, pemanfaat, dan/atau penimbun, dilakukan oleh Pemerintah Daerah.
+(2) Ketentuan mengenai tata cara pengawasan penanggulangan dan pemulihan fungsi lingkungan hidup akibat pencemaran dan/atau kerusakan lingkungan hidup sebagaimana dimaksud pada ayat (1) dan ayat (2), dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan yang berlaku.
