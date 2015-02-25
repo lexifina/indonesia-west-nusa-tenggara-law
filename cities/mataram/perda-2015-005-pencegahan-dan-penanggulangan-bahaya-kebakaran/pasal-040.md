@@ -1,0 +1,3 @@
+# Pasal 40
+(1) Pada tahap pelaksanaan pembangunan gedung baru sebagaimana dimaksud dalam Pasal 37 Satuan melaksanakan pengawasan berkala sesuai tugas pokok dan fungsi dan/atau pengawasan bersama perangkat daerah yang tugas pokok dan fungsinya bertanggung jawab dalam bidang penataan dan pengawasan bangunan dan/atau Tim Ahli Bangunan Gedung (TABG) untuk memeriksa kesesuaian antara gambar-gambar instalasi bangunan yang merupakan lampiran Izin Mendirikan Bangunan (IMB) dengan pelaksanaan di lapangan.
+(2) Apabila ada ketidaksesuaian antara gambar-gambar instalasi bangunan sebagaimana dimaksud pada ayat (1) dengan pelaksanaan pembangunan dilapangan, Satuan memberikan peringatan kepada pemilik bangunan dan/atau pemborong untuk menyesuaikan dengan IMB.
