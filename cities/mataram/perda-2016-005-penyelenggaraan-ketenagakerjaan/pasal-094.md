@@ -1,0 +1,4 @@
+# Pasal 94
+Perundingan Bipartit dinyatakan gagal, apabila :
+a. dalam jangka waktu 30 (tiga puluh) hari sebagaimana dimaksud dalam Pasal 93 ayat (3) salah satu pihak menolak untuk berunding atau telah dilakukan perundingan tetapi tidak mencapai kesepakatan;
+b. dalam hal salah satu pihak telah meminta dilakukan perundingan secara tertulis 2 (dua) kali berturut-turut dan pihak lainnya menolak atau tidak menanggapi melakukan perundingan dalam kurun waktu kurang dari 30 (tiga puluh hari); atau c. dalam hal perundingan bipartit gagal sebagaimana dimaksud pada huruf a dan huruf b, maka salah satu atau kedua belah pihak mencatatkan perselisihannya kepada Dinas dengan melampirkan bukti bahwa upaya-upaya penyelesaian melalui perundingan Bipartit telah dilakukan untuk diselesaikan melalui mediasi atau konsiliasi maupun arbitrase.
