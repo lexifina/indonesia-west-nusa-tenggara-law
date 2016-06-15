@@ -1,0 +1,6 @@
+# Pasal 24
+(1) Dalam hal Prasarana, Sarana, dan Utilitas dalam kondisi tidak baik dan belum diserahkan kepada Pemerintah Daerah, dimana Pengembang tidak diketahui kedudukan dan/atau keberadaannya, maka Pemerintah Daerah dapat memohon kepada Pengadilan untuk menyatakan Pengembang tidak dapat diketahui kedudukannya.
+(2) Putusan pengadilan sebagaimana dimaksud pada ayat (1), dan surat kuasa pelepasan hak atas tanah dan/atau bangunan pada Rencana Tapak dijadikan dasar oleh Pemerintah Daerah dalam pembuatan Akta Notaris pernyataan pelepasan hak atas tanah dan/atau bangunan.
+(3) Putusan Pengadilan, Surat Kuasa, dan Akta Notaris sebagaimana dimaksud pada ayat (2), dijadikan dasar bagi Pemerintah Daerah untuk mengajukan permohonan pendaftaran hak atas tanah kepada Badan Pertanahan Nasional.
+(4) Setelah sertifikat hak atas tanah Prasarana, Sarana dan Utilitas diterbitkan oleh Badan Pertanahan Nasional, pengelola barang milik daerah wajib melakukan pencatatan aset lahan Prasarana, Sarana, dan Utilitas ke dalam Daftar Barang Milik Daerah.
+(5) Walikota dapat menyerahkan aset Prasarana, Sarana, dan Utilitas kepada SKPD yang berwenang mengelola dan memelihara setelah sertifikat hak atas tanah Prasarana, Sarana, dan Utilitas diterbitkan oleh Badan Pertanahan Nasional.
