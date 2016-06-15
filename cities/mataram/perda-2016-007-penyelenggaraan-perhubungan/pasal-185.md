@@ -1,0 +1,4 @@
+# Pasal 185
+(1) Sanksi administratif berupa teguran dan peringatan tertulis sebagaimana dimaksud dalam Pasal 184 ayat (2) huruf a dan huruf b, dikenai sebanyak 3 (tiga) kali dengan jangka waktu masing-masing 10 (sepuluh) hari kalender.
+(2) Sanksi adminstratif berupa denda administratif sebagaimana dimaksud dalam Pasal 184 ayat (2) huruf c, dikenakan setelah berakhirnya jangka waktu peringatan tertulis paling sedikit Rp.100.000,- (seratus ribu rupiah) dan paling banyak Rp.1.000.000,- (satu juta rupiah).
+(3) Sanksi adminstratif berupa pencabutan izin sebagaimana dimaksud pada Pasal 184 ayat (2) huruf d, dikenakan pada pelanggaran ketentuan Pasal 70, Pasal 71, Pasal 72, Pasal 73 ayat (1) dan Pasal 74, setelah 60 (enam puluh) hari kalender dari batas waktu akhir pembayaran denda administrasi tidak dilaksanakan.
