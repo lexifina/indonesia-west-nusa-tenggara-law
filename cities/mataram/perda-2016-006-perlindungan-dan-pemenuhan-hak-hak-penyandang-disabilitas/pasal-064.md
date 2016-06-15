@@ -1,0 +1,3 @@
+# Pasal 64
+(1) Pelayanan informasi sebagaimana dimaksud dalam Pasal 58 ayat (2) huruf a, dilaksanakan untuk memberikan informasi secara benar dan akurat kepada penyandang disabilitas berkenaan dengan aksesibilitas yang tersedia pada bangunan umum, jalan umum, pertamanan dan pemakaman umum, dan transportasi umum serta semua penyelenggara pelayanan publik.
+(2) Pelayanan khusus sebagaimana dimaksud dalam Pasal 58 ayat (2) huruf b, dilaksanakan untuk memberikan kemudahan bagi penyandang disabilitas dalam melaksanakan kegiatannya pada bangunan umum, jalan umum, pertamanan dan pemakaman umum, dan transportasi umum serta semua penyelenggara pelayanan publik.
