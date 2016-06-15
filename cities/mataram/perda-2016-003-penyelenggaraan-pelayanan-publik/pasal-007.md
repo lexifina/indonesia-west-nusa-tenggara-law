@@ -1,0 +1,5 @@
+# Pasal 7
+(1) Pelayanan barang publik sebagaimana dimaksud dalam Pasal 6 ayat (1) huruf a merupakan pelayanan yang menghasilkan berbagai bentuk atau jenis barang yang digunakan oleh publik, sesuai kewenangan Pemerintah Daerah berdasarkan ketentuan peraturan perundang-undangan dan penyelarasan Pelayanan Publik yang dilaksanakan oleh BUMD.
+(2) Pelayanan barang publik sebagaimana dimaksud pada ayat (1), meliputi :
+a. pengadaan dan penyaluran barang publik yang dilakukan oleh SKPD yang sebagian atau seluruh dananya bersumber dari APBD;
+b. pengadaan dan penyaluran barang publik yang dilakukan oleh badan usaha yang modal pendiriannya sebagian atau seluruhnya bersumber dari kekayaan Daerah yang dipisahkan; dan c. pengadaan dan penyaluran barang publik yang pembiayaannya tidak bersumber dari APBD atau badan usaha yang modal pendiriannya sebagian atau seluruhnya bersumber dari kekayaan Daerah yang dipisahkan, tetapi ketersediaannya menjadi misi Daerah, yang ditetapkan sesuai ketentuan peraturan perundang-undangan.
