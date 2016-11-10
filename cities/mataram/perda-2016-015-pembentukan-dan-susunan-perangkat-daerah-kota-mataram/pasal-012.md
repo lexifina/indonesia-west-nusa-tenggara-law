@@ -1,0 +1,4 @@
+# Pasal 12
+(1) Penyesuaian status kelembagaan dan pengisian jabatan pada Rumah Sakit Umum Daerah Kota Mataram dan Pusat Kesehatan Masyarakat di Kota Mataram, dilaksanakan paling lama 2 (dua) tahun sejak diberlakukannya Peraturan Pemerintah tentang Perangkat Daerah.
+(2) Pada saat Peraturan Daerah ini mulai berlaku, pegawai Aparatur Sipil Negara pada satuan kerja perangkat daerah yang terbentuk sebelum Peraturan Daerah ini, tetap melaksanakan tugasnya sampai dengan diisinya jabatan kepala Perangkat Daerah dan kepala unit kerja berdasarkan Peraturan Daerah ini.
+(3) Pada saat Peraturan Daerah ini mulai berlaku, Unit Pelaksana Teknis (UPT) yang terbentuk sebelum Peraturan Daerah ini, tetap melaksanakan tugasnya sampai dengan ditetapkannya Peraturan Walikota tentang Pembentukan Unit Pelaksana Teknis yang baru berdasarkan ketentuan peraturan perundang-undangan.
