@@ -1,0 +1,2 @@
+# Pasal 15
+Antisipasi dini dengan cara pengawasan di lingkungan satuan pendidikan dan institusi pendidikan tinggi sebagaimana dimaksud dalam Pasal 8 ayat (2) huruf g, dilakukan melalui kegiatan pemantauan dan/atau razia rutin terhadap peserta didik/mahasiswa setelah berkoordinasi dengan BNNK instansi vertikal, instansi pemerintah provinsi, instansi pemerintah pusat dan/atau kementerian/lembaga terkait.

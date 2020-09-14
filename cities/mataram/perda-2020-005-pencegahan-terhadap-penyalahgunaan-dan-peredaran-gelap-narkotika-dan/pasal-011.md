@@ -1,0 +1,6 @@
+# Pasal 11
+(1) Antisipasi dini dengan cara bekerjasama dengan satuan pendidikan, institusi pendidikan tinggi, dan instansi vertikal sebagaimana dimaksud dalam Pasal 8 ayat (2) huruf c, dilakukan melalui kegiatan:
+a. pendidikan mengenai bahaya narkotika, psikotropika, dan zat adiktif di institusi pendidikan tinggi dan satuan pendidikan sebagai salah satu sub-kurikulum yang wajib diikuti oleh setiap mahasiswa dan peserta didik;
+b. kerjasama dengan satuan pendidikan dan institusi pendidikan tinggi untuk merancang program pemantauan, pencegahan, dan program penanggulangan narkotika, psikotropika, dan zat Adiktif lainnya secara holistik;
+c. koordinasi dengan dosen, pendidik, guru BK (bimbingan konseling), tenaga kependidikan, pengurus osis, satpam/ security , atau penjaga kantin di lingkungan satuan pendidikan/institusi pendidikan tinggi untuk mengawasi peserta didik/mahasiswa; dan d. melaporkan kepada pimpinan institusi pendidikan tinggi atau pimpinan satuan pendidikan apabila mengetahui peserta didik/mahasiswa yang menyalahgunakan narkotika, psikotropika dan zat adiktif lainnya.
+(2) Ketentuan sebagaimana dimaksud pada ayat (1) dapat dilakukan setelah terlebih dahulu berkoordinasi dengan dengan BNNK, instansi vertikal, instansi pemerintah provinsi, instansi pemerintah pusat dan/atau kementerian/Lembaga terkait.
