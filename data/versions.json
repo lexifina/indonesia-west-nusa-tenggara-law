@@ -1,0 +1,530 @@
+{
+ "country": "ID-NB",
+ "acts": [
+  {
+   "slug": "cities/mataram/perda-2011-004-pajak-hotel",
+   "unit": "mataram",
+   "short": "Perda Mataram City 4/2011",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR : 4 TAHUN 2011 TENTANG PAJAK HOTEL",
+   "url": "https://jdih.mataramkota.go.id/dokumen/21",
+   "versions": [
+    {
+     "from": "2011-03-30",
+     "units": 37,
+     "source_url": "https://jdih.mataramkota.go.id/storage/21/Perda-Kota-Mataram-Nomor-4-Tahun-2011-tentang-Pajak-Hotel_sign.pdf",
+     "sha256": "751ea8aef2ec0cd2355056ab98178db6672345add2fa5c9eab7def581ed2ef21"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2011-007-tata-cara-pendirian-pengawasan-pengendalian-dan-penyelenggaraan",
+   "unit": "mataram",
+   "short": "Perda Mataram City 7/2011",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 7 TAHUN 2011 TENTANG TATA CARA PENDIRIAN, PENGAWASAN, PENGENDALIAN DAN PENYELENGGARAAN MENARA TELEKOMUNIKASI",
+   "url": "https://jdih.mataramkota.go.id/dokumen/18",
+   "versions": [
+    {
+     "from": "2011-05-09",
+     "units": 25,
+     "source_url": "https://jdih.mataramkota.go.id/storage/18/Perda-Kota-Mataram-Nomor-7-Tahun-2011-tentang-Tata-Cara-Pendirian%2C-Pengawasan%2C-Pengendalian-dan-Penyelenggaraan-Menara-Telekomunikasi_sign.pdf",
+     "sha256": "e5255cfd93ab29bfb58b858a951c7561d53904c7671515617c55882254e07c2d"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2012-003-pembentukan-lembaga-kemasyarakatan-di-kelurahan",
+   "unit": "mataram",
+   "short": "Perda Mataram City 3/2012",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 3 TAHUN 2012 TENTANG PEMBENTUKAN LEMBAGA KEMASYARAKATAN DI KELURAHAN",
+   "url": "https://jdih.mataramkota.go.id/dokumen/26",
+   "versions": [
+    {
+     "from": "2012-05-01",
+     "units": 33,
+     "source_url": "https://jdih.mataramkota.go.id/storage/26/Perda-Kota-Mataram-Nomor-3-Tahun-2012-tentang-PEMBENTUKAN-LEMBAGA-KEMASYARAKATAN-DI-KELURAHAN_sign.pdf",
+     "sha256": "d763417de927e500fae862c5e6e547fbb6b02ec84615e1d28121d7eb47279dfe"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2012-004-penyelenggaraan-perlindungan-perempuan-dan-anak-dari-tindak-kekerasan",
+   "unit": "mataram",
+   "short": "Perda Mataram City 4/2012",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 4 TAHUN 2012 TENTANG PENYELENGGARAAN PERLINDUNGAN PEREMPUAN DAN ANAK DARI TINDAK KEKERASAN",
+   "url": "https://jdih.mataramkota.go.id/dokumen/27",
+   "versions": [
+    {
+     "from": "2012-05-01",
+     "units": 39,
+     "source_url": "https://jdih.mataramkota.go.id/storage/27/Perda-Kota-Mataram-Nomor-4-Tahun-2012-tentang-PENYELENGGARAAN-PERLINDUNGAN-PEREMPUAN-DAN-ANAK-DARI-TINDAK-KEKERASAN_sign.pdf",
+     "sha256": "2c22485aecb4ba2d1f25ea6408fda158aa57b6b6e25f078e834662ad138a1f0c"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2012-005-penanggulangan-anak-jalanan-gelandangan-dan-pengemis-di-kota-mataram",
+   "unit": "mataram",
+   "short": "Perda Mataram City 5/2012",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 5 TAHUN 2012 TENTANG PENANGGULANGAN ANAK JALANAN, GELANDANGAN DAN PENGEMIS DI KOTA MATARAM",
+   "url": "https://jdih.mataramkota.go.id/dokumen/28",
+   "versions": [
+    {
+     "from": "2012-05-01",
+     "units": 27,
+     "source_url": "https://jdih.mataramkota.go.id/storage/28/Perda-Kota-Mataram-Nomor-5-Tahun-2012-tentang-Penanggulangan-Anak-Jalanan%2C-Gelandangan-dan-Pengemis_sign.pdf",
+     "sha256": "537238042b911a5fa55d2f106214da157eb98002812ce82b815d6340c1bdbd5a"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2012-006-penanggulangan-kemiskinan-di-kota-mataram",
+   "unit": "mataram",
+   "short": "Perda Mataram City 6/2012",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 6 TAHUN 2012 TENTANG PENANGGULANGAN KEMISKINAN DI KOTA MATARAM",
+   "url": "https://jdih.mataramkota.go.id/dokumen/23",
+   "versions": [
+    {
+     "from": "2012-05-01",
+     "units": 37,
+     "source_url": "https://jdih.mataramkota.go.id/storage/23/Perda-Kota-Mataram-Nomor-6-Tahun-2012-tentang-Penanggulangan-Kemiskinan_sign.pdf",
+     "sha256": "7ae92a9040f78d1e1e1f76254406a0ab33be2f35e44186f2377f039926f860bb"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2012-008-pembebasan-retribusi-pelayanan-kesehatan-dasar-di-puskesmas-dan",
+   "unit": "mataram",
+   "short": "Perda Mataram City 8/2012",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 8 TAHUN 2012 TENTANG PEMBEBASAN RETRIBUSI PELAYANAN KESEHATAN DASAR DI PUSKESMAS DAN JARINGANNYA",
+   "url": "https://jdih.mataramkota.go.id/dokumen/25",
+   "versions": [
+    {
+     "from": "2012-09-01",
+     "units": 27,
+     "source_url": "https://jdih.mataramkota.go.id/storage/25/Perda-Kota-Mataram-Nomor-8-Tahun-2012-tentang-Pembebasan-Retribusi-Pelayanan-Kesehatan-Dasar-di-Puskesmas-dan-Jaringannya_sign.pdf",
+     "sha256": "c604f0726f35ef82cf68a724b9b5c4401915cb2b647ec92ae0589289bb4488a8"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2013-001-penyelenggaraan-kesejahteraan-sosial",
+   "unit": "mataram",
+   "short": "Perda Mataram City 1/2013",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 1 TAHUN 2013 TENTANG PENYELENGGARAAN KESEJAHTERAAN SOSIAL",
+   "url": "https://jdih.mataramkota.go.id/dokumen/36",
+   "versions": [
+    {
+     "from": "2013-02-28",
+     "units": 63,
+     "source_url": "https://jdih.mataramkota.go.id/storage/36/Perda-Kota-Mataram-Nomor-1-Tahun-2013-tentang-Penyelenggaraan-Kesejahteraan-Sosial_sign.pdf",
+     "sha256": "b98cb073369a59ae068ff1d5c71446c1a58a51c6ec5209a48d93f61fb997e733"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2013-003-penyelenggaraan-pendidikan-diniyah-takmiliyah",
+   "unit": "mataram",
+   "short": "Perda Mataram City 3/2013",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 3 TAHUN 2013 TENTANG PENYELENGGARAAN PENDIDIKAN DINIYAH TAKMILIYAH",
+   "url": "https://jdih.mataramkota.go.id/dokumen/40",
+   "versions": [
+    {
+     "from": "2013-02-28",
+     "units": 29,
+     "source_url": "https://jdih.mataramkota.go.id/storage/40/Perda-Kota-Mataram-Nomor-3-Tahun-2013-tentang-Penyelenggaraan-Pendidikan-Diniyah-Takmiliyah_sign.pdf",
+     "sha256": "024a860b6ed15c5e64e61e5fb9a7b3e5e09e0d053e47cc36a300058360aa219d"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2013-004-kawasan-tanpa-rokok",
+   "unit": "mataram",
+   "short": "Perda Mataram City 4/2013",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 4 TAHUN 2013 TENTANG KAWASAN TANPA ROKOK",
+   "url": "https://jdih.mataramkota.go.id/dokumen/38",
+   "versions": [
+    {
+     "from": "2013-06-28",
+     "units": 34,
+     "source_url": "https://jdih.mataramkota.go.id/storage/38/Perda-Kota-Mataram-Nomor-4-Tahun-2013-tentang-Kawasan-Tanpa-Rokok_sign.pdf",
+     "sha256": "25f7cbcff553e457fa947ee16c56cb64345abc3c55e4577b24065035e8b4a24d"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2013-005-perubahan-atas-peraturan-daerah-kota-mataram-nomor-8-tahun-2011",
+   "unit": "mataram",
+   "short": "Perda Mataram City 5/2013",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 5 TAHUN 2013 TENTANG PERUBAHAN ATAS PERATURAN DAERAH KOTA MATARAM NOMOR 8 TAHUN 2011 TENTANG PENYERTAAN MODAL PEMERINTAH KOTA MATARAM KEPADA BADAN USAHA MILIK DAERAH DAN BADAN HUKUM LAINNYA",
+   "url": "https://jdih.mataramkota.go.id/dokumen/35",
+   "versions": [
+    {
+     "from": "2013-06-28",
+     "units": 4,
+     "source_url": "https://jdih.mataramkota.go.id/storage/35/Perda-Kota-Mataram-Nomor-5-Tahun-2013-tentang-Perubahan-Perda--8-2011-ttg-Penyertaan-Modal-Pemkot-Mataram-kpd-BUMD-dan-Badan-Hukum-lainnya_sign.pdf",
+     "sha256": "b061e8760d68e997e152e622a0347fd7a1568909ff69c76bf299a604a2c83929"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2014-001-penyelenggaraan-reklame",
+   "unit": "mataram",
+   "short": "Perda Mataram City 1/2014",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 1 TAHUN 2014 TENTANG PENYELENGGARAAN REKLAME",
+   "url": "https://jdih.mataramkota.go.id/dokumen/50",
+   "versions": [
+    {
+     "from": "2014-02-28",
+     "units": 62,
+     "source_url": "https://jdih.mataramkota.go.id/storage/50/Perda-Nomor-1-Tahun-2014-ttg-Penyelenggaraan-Reklame_sign.pdf",
+     "sha256": "d2338d9c4136d4c69afecb1052ecbeae6f051da39153a8991f3c8d046363c52d"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2014-002-tanggungjawab-sosial-perusahaan",
+   "unit": "mataram",
+   "short": "Perda Mataram City 2/2014",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 2 TAHUN 2014 TENTANG TANGGUNGJAWAB SOSIAL PERUSAHAAN",
+   "url": "https://jdih.mataramkota.go.id/dokumen/51",
+   "versions": [
+    {
+     "from": "2014-02-28",
+     "units": 23,
+     "source_url": "https://jdih.mataramkota.go.id/storage/51/Perda-Nomor-2-Tahun-2014-ttg-Tanggungjawab-Sosial-Perusahaan_sign.pdf",
+     "sha256": "23f64de5bf0212b18ce1ca588bc92cda4c247ce984c57dd9f7931646553708ae"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2014-003-pemberdayaan-usaha-mikro-kecil-dan-menengah",
+   "unit": "mataram",
+   "short": "Perda Mataram City 3/2014",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 3 TAHUN 2014 TENTANG PEMBERDAYAAN USAHA MIKRO, KECIL DAN MENENGAH",
+   "url": "https://jdih.mataramkota.go.id/dokumen/49",
+   "versions": [
+    {
+     "from": "2014-02-28",
+     "units": 35,
+     "source_url": "https://jdih.mataramkota.go.id/storage/49/Perda-Nomor-3-Tahun-2014-ttg-Pemberdayaan-Usaha-Mikro%2C-Kecil-dan-Menengah_sign.pdf",
+     "sha256": "3dce7e971e7c98bbd45b73407cd433071383a2549dbd93eeec8a7d50c9966f3e"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2014-004-bangunan-gedung",
+   "unit": "mataram",
+   "short": "Perda Mataram City 4/2014",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 4 TAHUN 2014 TENTANG BANGUNAN GEDUNG",
+   "url": "https://jdih.mataramkota.go.id/dokumen/48",
+   "versions": [
+    {
+     "from": "2014-07-05",
+     "units": 180,
+     "source_url": "https://jdih.mataramkota.go.id/storage/48/Perda-Nomor-4-Tahun-2014-ttg-Bangunan-Gedung_sign.pdf",
+     "sha256": "0bdd0e60ded5f8c5efd3dae18bac8af7f8fa77841561aa19eab4d6ecaacb855e"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2014-005-izin-usaha-jasa-konstruksi",
+   "unit": "mataram",
+   "short": "Perda Mataram City 5/2014",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 5 TAHUN 2014 TENTANG IZIN USAHA JASA KONSTRUKSI",
+   "url": "https://jdih.mataramkota.go.id/dokumen/47",
+   "versions": [
+    {
+     "from": "2014-07-05",
+     "units": 41,
+     "source_url": "https://jdih.mataramkota.go.id/storage/47/Perda-Nomor-5-Tahun-2014-ttg-Izin-Usaha-Jasa-Konstruksi_sign.pdf",
+     "sha256": "ec926218d8f9c3dea92ca0fabc0311a066ba3ef7882586cc4e7e0d58acd0dd4d"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2015-001-pengelolaan-zakat-infak-dan-sedekah",
+   "unit": "mataram",
+   "short": "Perda Mataram City 1/2015",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 1 TAHUN 2015 TENTANG PENGELOLAAN ZAKAT, INFAK DAN SEDEKAH",
+   "url": "https://jdih.mataramkota.go.id/dokumen/78",
+   "versions": [
+    {
+     "from": "2015-01-14",
+     "units": 59,
+     "source_url": "https://jdih.mataramkota.go.id/storage/77/PERDA-Nomor-1-Tahun-2015-tentang--Zakat%2C-Infak-dan-Sedekah_sign.pdf",
+     "sha256": "f349fd337ef39c0b792acbd2977adcdd2921cb7c4262da4782b9f1678b531454"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2015-002-pengendalian-dan-pengawasan-minuman-beralkohol",
+   "unit": "mataram",
+   "short": "Perda Mataram City 2/2015",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 2 TAHUN 2015 TENTANG PENGENDALIAN DAN PENGAWASAN MINUMAN BERALKOHOL",
+   "url": "https://jdih.mataramkota.go.id/dokumen/79",
+   "versions": [
+    {
+     "from": "2015-01-14",
+     "units": 35,
+     "source_url": "https://jdih.mataramkota.go.id/storage/78/PERDA-Nomor-2-Tahun-2015-tentang-Pengendalian-dan-Pengawasan-Minuman-Beralkohol_sign.pdf",
+     "sha256": "a40826844548664b4d757785b29081ccbc3db01a23ea66829f7126c7dedabba4"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2015-003-krama-adat-sasak",
+   "unit": "mataram",
+   "short": "Perda Mataram City 3/2015",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 3 TAHUN 2015 TENTANG KRAMA ADAT SASAK",
+   "url": "https://jdih.mataramkota.go.id/dokumen/80",
+   "versions": [
+    {
+     "from": "2015-01-14",
+     "units": 30,
+     "source_url": "https://jdih.mataramkota.go.id/storage/79/PERDA-Nomor-3-Tahun-2015-tentang-Krama-Adat-Sasak_sign.pdf",
+     "sha256": "06c77b0607539a1fef58814eee3d69f190936f0a91692fe0069fecabcac3dcb4"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2015-004-penyelenggaraan-penanggulangan-bencana-daerah",
+   "unit": "mataram",
+   "short": "Perda Mataram City 4/2015",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 4 TAHUN 2015 TENTANG PENYELENGGARAAN PENANGGULANGAN BENCANA DAERAH",
+   "url": "https://jdih.mataramkota.go.id/dokumen/81",
+   "versions": [
+    {
+     "from": "2015-02-25",
+     "units": 64,
+     "source_url": "https://jdih.mataramkota.go.id/storage/80/PERDA-Nomor-4-Tahun-2015-tentang-Penyelenggaraan-Penanggulangan-Bencana-Daerah_sign.pdf",
+     "sha256": "e88a280a0daae3d9b8882ead49456764da1131a7b1960131f76b5c0680c3be2b"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2015-005-pencegahan-dan-penanggulangan-bahaya-kebakaran",
+   "unit": "mataram",
+   "short": "Perda Mataram City 5/2015",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 5 TAHUN 2015 TENTANG PENCEGAHAN DAN PENANGGULANGAN BAHAYA KEBAKARAN",
+   "url": "https://jdih.mataramkota.go.id/dokumen/82",
+   "versions": [
+    {
+     "from": "2015-02-25",
+     "units": 55,
+     "source_url": "https://jdih.mataramkota.go.id/storage/81/PERDA-Nomor-5-Tahun-2015-tentang-Pencegahan-dan-Penanggulangan-Bahaya-Kebakaran_sign.pdf",
+     "sha256": "8c703906a990fc6ba019f8ce1f3cf9bf35a30700ff3f51d57a9ccc1e6e7c5ab5"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2015-006-perlindungan-dan-pengelolaan-lingkungan-hidup",
+   "unit": "mataram",
+   "short": "Perda Mataram City 6/2015",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 6 TAHUN 2015 TENTANG PERLINDUNGAN DAN PENGELOLAAN LINGKUNGAN HIDUP",
+   "url": "https://jdih.mataramkota.go.id/dokumen/77",
+   "versions": [
+    {
+     "from": "2015-02-25",
+     "units": 170,
+     "source_url": "https://jdih.mataramkota.go.id/storage/76/PERDA-Nomor-6-Tahun-2015-tentang-Perlindungan-dan-Pengelolaan-Lingkungan-Hidup_sign.pdf",
+     "sha256": "95228ce456f330291220ca6474194b37d72369dcf343c1d0607ce06ae4aef3a2"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2015-011-ketenteraman-dan-ketertiban-umum",
+   "unit": "mataram",
+   "short": "Perda Mataram City 11/2015",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 11 TAHUN 2015 TENTANG KETENTERAMAN DAN KETERTIBAN UMUM",
+   "url": "https://jdih.mataramkota.go.id/dokumen/86",
+   "versions": [
+    {
+     "from": "2015-09-15",
+     "units": 46,
+     "source_url": "https://jdih.mataramkota.go.id/storage/85/PERDA-Nomor-11-Tahun-2015---Ketentraman-%26-Ketertiban-Umum1_sign.pdf",
+     "sha256": "0288c019a4d350258c36efdf07624cd5e16d56d39c00a5e73ef98f775e3af991"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2016-003-penyelenggaraan-pelayanan-publik",
+   "unit": "mataram",
+   "short": "Perda Mataram City 3/2016",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 3 TAHUN 2016 TENTANG PENYELENGGARAAN PELAYANAN PUBLIK",
+   "url": "https://jdih.mataramkota.go.id/dokumen/110",
+   "versions": [
+    {
+     "from": "2016-06-15",
+     "units": 51,
+     "source_url": "https://jdih.mataramkota.go.id/storage/109/PERDA-Nomor-3-Tahun-2016-PELAYANAN-PUBLIK_sign.pdf",
+     "sha256": "2a8a12e976aa5261a2b49714833bcbd62e3778ded37568dec79a880dab6ab0c4"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2016-004-penyediaan-penyerahan-dan-pengelolaan-prasarana-sarana-dan-utilitas",
+   "unit": "mataram",
+   "short": "Perda Mataram City 4/2016",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 4 TAHUN 2016 TENTANG PENYEDIAAN, PENYERAHAN DAN PENGELOLAAN PRASARANA, SARANA DAN UTILITAS",
+   "url": "https://jdih.mataramkota.go.id/dokumen/111",
+   "versions": [
+    {
+     "from": "2016-06-15",
+     "units": 38,
+     "source_url": "https://jdih.mataramkota.go.id/storage/110/PERDA-nomor-4-tahun-2016-PRASARANA%2C-SARANA-%26-UTILITAS_sign.pdf",
+     "sha256": "22436261aac3a7d8bc41430105134fbc1de57e94469b541f4ee807cbd3cb5ae1"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2016-005-penyelenggaraan-ketenagakerjaan",
+   "unit": "mataram",
+   "short": "Perda Mataram City 5/2016",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 5 TAHUN 2016 TENTANG PENYELENGGARAAN KETENAGAKERJAAN",
+   "url": "https://jdih.mataramkota.go.id/dokumen/108",
+   "versions": [
+    {
+     "from": "2016-06-15",
+     "units": 121,
+     "source_url": "https://jdih.mataramkota.go.id/storage/107/PERDA-Nomor-5-Tahun-2016-tentang-KETENAGAKERJAAN_sign.pdf",
+     "sha256": "f6afb8ddc5001378b63b2666e18d1ab5529306016c1085baa3255739bc3b25cd"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2016-006-perlindungan-dan-pemenuhan-hak-hak-penyandang-disabilitas",
+   "unit": "mataram",
+   "short": "Perda Mataram City 6/2016",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 6 TAHUN 2016 TENTANG PERLINDUNGAN DAN PEMENUHAN HAK-HAK PENYANDANG DISABILITAS",
+   "url": "https://jdih.mataramkota.go.id/dokumen/109",
+   "versions": [
+    {
+     "from": "2016-06-15",
+     "units": 100,
+     "source_url": "https://jdih.mataramkota.go.id/storage/108/PERDA-Nomor-6-Tahun-2016-tentang-Perlindungan-dan-Pemenuhan-Hak-Hak-Penyandang-Disabilitas-_sign.pdf",
+     "sha256": "ef042fd192e560523b504bfd55242a301e893e3a9932f7d9a6c09fe98a42c81e"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2016-007-penyelenggaraan-perhubungan",
+   "unit": "mataram",
+   "short": "Perda Mataram City 7/2016",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 7 TAHUN 2016 TENTANG PENYELENGGARAAN PERHUBUNGAN",
+   "url": "https://jdih.mataramkota.go.id/dokumen/112",
+   "versions": [
+    {
+     "from": "2016-06-15",
+     "units": 199,
+     "source_url": "https://jdih.mataramkota.go.id/storage/111/PERDA-Nomor-7-Tahun-2016-tentang-PERHUBUNGAN.pdf",
+     "sha256": "07db9acb69d8179efcac3f6aef2f92d55ecdf46c2022f9e21e9fd628be3ab20c"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2016-008-perubahan-atas-peraturan-daerah-nomor-27-tahun-2001-tentang",
+   "unit": "mataram",
+   "short": "Perda Mataram City 8/2016",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 8 TAHUN 2016 TENTANG PERUBAHAN ATAS PERATURAN DAERAH NOMOR 27 TAHUN 2001 TENTANG MUSYAWARAH PEMBANGUNAN BERMITRA MASYARAKAT",
+   "url": "https://jdih.mataramkota.go.id/dokumen/113",
+   "versions": [
+    {
+     "from": "2016-06-15",
+     "units": 5,
+     "source_url": "https://jdih.mataramkota.go.id/storage/112/PERDA-Nomor-8-Tahun-2016-tentang-PERUBAHAN-PERDA-MPBM.pdf",
+     "sha256": "9a24773d6d927d9fea00a1388098d73a02415eb6150c33163942ba861bc176c3"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2016-015-pembentukan-dan-susunan-perangkat-daerah-kota-mataram",
+   "unit": "mataram",
+   "short": "Perda Mataram City 15/2016",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 15 TAHUN 2016 TENTANG PEMBENTUKAN DAN SUSUNAN PERANGKAT DAERAH KOTA MATARAM",
+   "url": "https://jdih.mataramkota.go.id/dokumen/106",
+   "versions": [
+    {
+     "from": "2016-11-10",
+     "units": 19,
+     "source_url": "https://jdih.mataramkota.go.id/storage/105/PERDA-Nomor-15-Tahun-2016-tentang-Pembentukan-dan-Susunan-Perangkat-Daerah-Kota-Mataram.pdf",
+     "sha256": "e82d5fd637ddc1be8693261e38e5030f1cd37004f8073adb2e1e11c9fd68b809"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2016-017-penyelenggaraan-pencegahan-dan-peningkatan-kualitas-perumahan-kumuh",
+   "unit": "mataram",
+   "short": "Perda Mataram City 17/2016",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 17 TAHUN 2016 TENTANG PENYELENGGARAAN PENCEGAHAN DAN PENINGKATAN KUALITAS PERUMAHAN KUMUH DAN PERMUKIMAN KUMUH",
+   "url": "https://jdih.mataramkota.go.id/dokumen/145",
+   "versions": [
+    {
+     "from": "2016-12-29",
+     "units": 89,
+     "source_url": "https://jdih.mataramkota.go.id/storage/143/PERDA-Nomor-17-Tahun-2016-tentang-PENCEGAHAN-%26-PENINGKATAN-KUALITAS-PERUMAHAN-DAN-PERMUKIMAN-KUMUH.pdf",
+     "sha256": "25d1fb48c1651d65fd3cb32245f641ed5f281731b364489b9d3b09bcacbc64ec"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2020-002-perubahan-atas-peraturan-daerah-nomor-2-tahun-2014-tentang",
+   "unit": "mataram",
+   "short": "Perda Mataram City 2/2020",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 2 TAHUN 2020 TENTANG PERUBAHAN ATAS PERATURAN DAERAH NOMOR 2 TAHUN 2014 TENTANG TANGGUNGJAWAB SOSIAL PERUSAHAAN",
+   "url": "https://jdih.mataramkota.go.id/dokumen/301",
+   "versions": [
+    {
+     "from": "2020-08-03",
+     "units": 5,
+     "source_url": "https://jdih.mataramkota.go.id/storage/292/PERDA-KOTA-MATARAM-NOMOR-2-TAHUN-2020-TENTANG-PERUBAHAN-ATAS-PERDA-NOMOR-2-TAHUN-2014-TENTANG-TANGGUNG-JAWAB-SOSIAL-PERUSAHAAN_sign.pdf",
+     "sha256": "2d9c1e1c2792cb987ddf4ed4687f5ba715d41ca26cbe995efe2e117366445165"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2020-003-penyelenggaraan-sistem-pemerintahan-berbasis-elektronik",
+   "unit": "mataram",
+   "short": "Perda Mataram City 3/2020",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 3 TAHUN 2020 TENTANG PENYELENGGARAAN SISTEM PEMERINTAHAN BERBASIS ELEKTRONIK",
+   "url": "https://jdih.mataramkota.go.id/dokumen/302",
+   "versions": [
+    {
+     "from": "2020-09-14",
+     "units": 42,
+     "source_url": "https://jdih.mataramkota.go.id/storage/293/PERDA-KOTA-MATARAM-NOMOR-3-TAHUN-2020-TENTANG-Penyelenggaraan-Sistem-Pemerintahan-Berbasis-Elektronik_sign.pdf",
+     "sha256": "30c3f17f287755da07b1c3c2cc6ea1540454f4bacae5099aa18d80e8dbdec3e8"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2020-004-pengarusutamaan-gender",
+   "unit": "mataram",
+   "short": "Perda Mataram City 4/2020",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 4 TAHUN 2020 TENTANG PENGARUSUTAMAAN GENDER",
+   "url": "https://jdih.mataramkota.go.id/dokumen/303",
+   "versions": [
+    {
+     "from": "2020-09-14",
+     "units": 31,
+     "source_url": "https://jdih.mataramkota.go.id/storage/294/PERDA-KOTA-MATARAM-NOMOR-4-TAHUN-2020-TENTANG-Pengarusutamaan-Gender_sign.pdf",
+     "sha256": "8588376f1a7d997d1a6fc9e0b9e52c1f3cb391ae88ef995082f86c8f013ca60c"
+    }
+   ]
+  },
+  {
+   "slug": "cities/mataram/perda-2020-005-pencegahan-terhadap-penyalahgunaan-dan-peredaran-gelap-narkotika-dan",
+   "unit": "mataram",
+   "short": "Perda Mataram City 5/2020",
+   "title": "PERATURAN DAERAH KOTA MATARAM NOMOR 5 TAHUN 2020 TENTANG PENCEGAHAN TERHADAP PENYALAHGUNAAN DAN PEREDARAN GELAP NARKOTIKA DAN PREKURSOR NARKOTIKA",
+   "url": "https://jdih.mataramkota.go.id/dokumen/304",
+   "versions": [
+    {
+     "from": "2020-09-14",
+     "units": 54,
+     "source_url": "https://jdih.mataramkota.go.id/storage/295/PERDA-KOTA-MATARAM-NOMOR-5-TAHUN-2020-TENTANG-Pencegahan-Terhadap-Penyalahgunaan-dan-Peredaran-Gelap-Narkotika-dan-Prekursor-Narkotika_sign.pdf",
+     "sha256": "e884cf765d875887ab0f4256f64365fe6ebc38c8483635721b0039e813a9be83"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "parts": {
+  "40-mataram.json": {
+   "acts": [
+    "cities/mataram/perda-2011-004-pajak-hotel",
+    "cities/mataram/perda-2011-007-tata-cara-pendirian-pengawasan-pengendalian-dan-penyelenggaraan",
+    "cities/mataram/perda-2012-003-pembentukan-lembaga-kemasyarakatan-di-kelurahan",
+    "cities/mataram/perda-2012-004-penyelenggaraan-perlindungan-perempuan-dan-anak-dari-tindak-kekerasan",
+    "cities/mataram/perda-2012-005-penanggulangan-anak-jalanan-gelandangan-dan-pengemis-di-kota-mataram",
+    "cities/mataram/perda-2012-006-penanggulangan-kemiskinan-di-kota-mataram",
+    "cities/mataram/perda-2012-008-pembebasan-retribusi-pelayanan-kesehatan-dasar-di-puskesmas-dan",
+    "cities/mataram/perda-2013-001-penyelenggaraan-kesejahteraan-sosial",
+    "cities/mataram/perda-2013-003-penyelenggaraan-pendidikan-diniyah-takmiliyah",
+    "cities/mataram/perda-2013-004-kawasan-tanpa-rokok",
+    "cities/mataram/perda-2013-005-perubahan-atas-peraturan-daerah-kota-mataram-nomor-8-tahun-2011",
+    "cities/mataram/perda-2014-001-penyelenggaraan-reklame",
+    "cities/mataram/perda-2014-002-tanggungjawab-sosial-perusahaan",
+    "cities/mataram/perda-2014-003-pemberdayaan-usaha-mikro-kecil-dan-menengah",
+    "cities/mataram/perda-2014-004-bangunan-gedung",
+    "cities/mataram/perda-2014-005-izin-usaha-jasa-konstruksi",
+    "cities/mataram/perda-2015-001-pengelolaan-zakat-infak-dan-sedekah",
+    "cities/mataram/perda-2015-002-pengendalian-dan-pengawasan-minuman-beralkohol",
+    "cities/mataram/perda-2015-003-krama-adat-sasak",
+    "cities/mataram/perda-2015-004-penyelenggaraan-penanggulangan-bencana-daerah",
+    "cities/mataram/perda-2015-005-pencegahan-dan-penanggulangan-bahaya-kebakaran",
+    "cities/mataram/perda-2015-006-perlindungan-dan-pengelolaan-lingkungan-hidup",
+    "cities/mataram/perda-2015-011-ketenteraman-dan-ketertiban-umum",
+    "cities/mataram/perda-2016-003-penyelenggaraan-pelayanan-publik",
+    "cities/mataram/perda-2016-004-penyediaan-penyerahan-dan-pengelolaan-prasarana-sarana-dan-utilitas",
+    "cities/mataram/perda-2016-005-penyelenggaraan-ketenagakerjaan",
+    "cities/mataram/perda-2016-006-perlindungan-dan-pemenuhan-hak-hak-penyandang-disabilitas",
+    "cities/mataram/perda-2016-007-penyelenggaraan-perhubungan",
+    "cities/mataram/perda-2016-008-perubahan-atas-peraturan-daerah-nomor-27-tahun-2001-tentang",
+    "cities/mataram/perda-2016-015-pembentukan-dan-susunan-perangkat-daerah-kota-mataram",
+    "cities/mataram/perda-2016-017-penyelenggaraan-pencegahan-dan-peningkatan-kualitas-perumahan-kumuh",
+    "cities/mataram/perda-2020-002-perubahan-atas-peraturan-daerah-nomor-2-tahun-2014-tentang",
+    "cities/mataram/perda-2020-003-penyelenggaraan-sistem-pemerintahan-berbasis-elektronik",
+    "cities/mataram/perda-2020-004-pengarusutamaan-gender",
+    "cities/mataram/perda-2020-005-pencegahan-terhadap-penyalahgunaan-dan-peredaran-gelap-narkotika-dan"
+   ],
+   "sha256": "2cd1883f3ecb241d1264cabf55b30970d3862b1b38de7d6226203f92b170698e"
+  }
+ },
+ "schema": 1
+}
