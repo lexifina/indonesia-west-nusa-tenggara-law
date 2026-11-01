@@ -1,0 +1,17 @@
+{
+ "country": "ID-NB",
+ "name": "West Nusa Tenggara (Indonesia)",
+ "tz": "Asia/Makassar",
+ "future_branch": "future",
+ "publisher": "JDIH kabupaten and kota of Provinsi Nusa Tenggara Barat",
+ "history": "as-enacted",
+ "units": [
+  {
+   "id": "mataram",
+   "folder": "cities/mataram",
+   "name": "Kota Mataram",
+   "code": "ID-NB-MATARAM",
+   "source": "jdih.mataramkota.go.id"
+  }
+ ]
+}
